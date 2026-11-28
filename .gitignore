@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Secrets & machine-specific config — commit only the .env.example files
+.env
+.env.*
+!.env.example
+
+# Server runtime data (generated on first run: database, uploaded photos, voice files, certificate signing secret)
+server/data/
+server/uploads/
+
+# Expo / build output
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+/mobile/ios
+/mobile/android
+
+# Tools, editors, OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.*
